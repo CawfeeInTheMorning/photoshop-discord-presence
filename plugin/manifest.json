@@ -1,0 +1,26 @@
+{
+  "id": "com.local.ps-discord-presence",
+  "name": "Discord Presence",
+  "version": "1.0.0",
+  "main": "index.html",
+  "manifestVersion": 5,
+  "host": [{ "app": "PS", "minVersion": "23.0.0" }],
+  "requiredPermissions": {
+    "network": { "domains": "all" }
+  },
+  "icons": [
+    { "width": 48, "height": 48, "path": "icons/icon.png", "scale": [1, 2], "theme": ["all"], "species": ["pluginList"] }
+  ],
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "presencePanel",
+      "label": { "default": "Discord Presence" },
+      "minimumSize": { "width": 200, "height": 140 },
+      "preferredDockedSize": { "width": 240, "height": 180 },
+      "icons": [
+        { "width": 23, "height": 23, "path": "icons/panel.png", "scale": [1, 2], "theme": ["all"], "species": ["generic"] }
+      ]
+    }
+  ]
+}

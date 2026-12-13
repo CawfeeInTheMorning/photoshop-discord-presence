@@ -1,0 +1,11 @@
+{
+  "name": "ps-discord-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "@xhayper/discord-rpc": "^1.2.0",
+    "ws": "^8.18.0"
+  }
+}
